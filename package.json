@@ -1,0 +1,16 @@
+{
+  "name": "online-course-exam-platform-mern",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MERN online course and exam platform with admin, instructor, student, exam engine, and reports modules.",
+  "scripts": {
+    "install:all": "npm install && npm install --prefix server && npm install --prefix client",
+    "start": "npm start --prefix server",
+    "start:client": "npm run dev --prefix client",
+    "dev": "concurrently \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "seed": "npm run seed --prefix server"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
